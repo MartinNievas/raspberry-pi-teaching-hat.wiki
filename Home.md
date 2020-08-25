@@ -1,1 +1,4 @@
-raspberry-pi-teaching-hat wiki!
+# raspberry-pi-teaching-hat wiki!
+La raspberry-pi-teaching-hat es una placa diseñada especialmente para fines educativos, para permitir un aprendizaje rápido y fácil de los conceptos de programación utilizados en la materia informática 1. La misma también puede servir como base a nuevos proyectos. Un HAT es una placa complementaria para la raspberry pi, que se ajusta a un conjunto específico de reglas.
+
+El hat está diseñado para implementar programas de bajo nivel, comúnmente utilizados en los primeros años de las carreras de ingeniería electrónica. El mismo, se conecta a una Rasberry Pi, ampliando sus capacidades, entre las cuales podemos mencionar:
